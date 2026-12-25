@@ -18,6 +18,13 @@
 | `ArrayOperations/src/Main.java` | IDEA 新建工程自带的模板 |
 | `ArrayOperations/src/Solution.java` | 力扣 1. 两数之和（HashMap 一次遍历） |
 
+**力扣（`leetcode/`）**
+
+| 文件 | 内容 |
+|---|---|
+| `leetcode/0001-two-sum/Solution.java` | 1. 两数之和 · 哈希表，一次遍历 O(n) |
+| `leetcode/0009-palindrome-number/Solution.java` | 9. 回文数 · 转字符串，首尾双指针比到中间 O(log x) |
+
 ## 目录怎么放
 
 ```
