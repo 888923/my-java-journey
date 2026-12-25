@@ -4,14 +4,27 @@
 
 每天跟着教程和培训班写的代码、做过的力扣题，都放在这里。
 
+## 现在仓库里有什么
+
+**第 1 天（2026-12-25）· 数组 + 流程控制，写在 IDEA 工程 `ArrayOperations` 里**
+
+| 文件 | 内容 |
+|---|---|
+| `ArrayOperations/src/ArrayTraverse.java` | 遍历数组、倒序打印 |
+| `ArrayOperations/src/ArraySorting.java` | `Arrays.sort` / 冒泡排序练习 |
+| `ArrayOperations/src/MultiArray.java` | 二维数组、算学生平均分 |
+| `ArrayOperations/src/CommendLineArgument.java` | 命令行参数 |
+| `ArrayOperations/src/DebugTest.java` | 断点调试：嵌套循环 |
+| `ArrayOperations/src/Main.java` | IDEA 新建工程自带的模板 |
+| `ArrayOperations/src/Solution.java` | 力扣 1. 两数之和（HashMap 一次遍历） |
+
 ## 目录怎么放
 
 ```
 my-java-journey/
-├── day01-20261225/         # 当天跟教程 / 培训班写的示例代码
-│   ├── BreakContinueDemo.java
-│   └── ForLoopDemo.java
-├── day02-20261226/
+├── ArrayOperations/        # IDEA 工程（第 1 周的代码都在这里）
+│   └── src/
+├── 项目/                   # 第 1 周起：控制台版学生成绩管理 等
 └── leetcode/               # 力扣提交过的题，一题一个文件夹
     ├── 0001-two-sum/
     │   └── Solution.java
@@ -34,14 +47,18 @@ my-java-journey/
 
 ## 怎么跑
 
-需要 JDK 17 或更高版本：
+需要 JDK 17 或更高版本。单个文件：
 
 ```bash
-javac BreakContinueDemo.java
-java BreakContinueDemo
+cd ArrayOperations/src
+javac ArrayTraverse.java
+java ArrayTraverse
 ```
+
+或用 IDEA 打开 `ArrayOperations` 直接点 Run。
 
 ## 说明
 
 - 这里的代码是学习过程，不是最终水平——写得不好也照提交，能看出每天的进步比好看更重要。
 - 力扣的题，题号 + 英文名做文件夹名（如 `0001-two-sum`），方便面试时直接被翻到。
+- 每天的动作：`git add -A` → `git commit -m "dayXX：……"` → `git push`。
