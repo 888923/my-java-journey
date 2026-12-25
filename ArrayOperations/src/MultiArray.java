@@ -15,13 +15,14 @@ public class MultiArray {
         };
         // TODO:
         double average = 0;
+        int count=0;
         for (int[] score : scores) {
             for (int j : score) {
                 average += j;
+                count++;
             }
         }
-        average/=3;
-        average/=scores.length;
+        average/=count;
         System.out.println(average);
         if (Math.abs(average - 77.733333) < 0.000001) {
             System.out.println("测试成功");
