@@ -6,7 +6,7 @@ public class ArraySorting {
         System.out.println(Arrays.toString(ns));
         //冒泡排序
         /*for(int i=0;i<ns.length;i++){
-            for(int j=i+1;j<ns.length;j++){
+            for(int j=0;j<ns.length-i;j++){
                 if(ns[i]>ns[j]){
                     int temp=ns[i];
                     ns[i]=ns[j];
